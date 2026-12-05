@@ -1,0 +1,14 @@
+{
+  "camera": 0,
+  "dict": "DICT_4X4_1000",
+  "port": 8767,
+  "width": 640,
+  "height": 480,
+  "marker_size": 3.0,
+  "fast_shutter": false,
+  "no_filter": false,
+  "no_preview": false,
+  "fields": [
+    "angle_x"
+  ]
+}

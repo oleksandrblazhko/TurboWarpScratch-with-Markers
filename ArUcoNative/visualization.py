@@ -33,7 +33,7 @@ def draw_marker_info(frame, corners, marker_id, angle):
     min_x = int(np.min(corners[:, 0]))
     min_y = int(np.min(corners[:, 1]))
 
-    angle_str = f"{angle:+.1f}°" if angle is not None else "0.0°"
+    angle_str = f"{angle:+.1f} deg" if angle is not None else "0.0 deg"
     text = f"ArUco #{marker_id} | {angle_str}"
 
     font = cv2.FONT_HERSHEY_SIMPLEX
